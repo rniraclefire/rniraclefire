@@ -1,5 +1,7 @@
 I'll make a website someday :)
 
+I am not for hire.
+
 ## Featured
 
 - [Atelier](https://github.com/teamfireworks/atelier) ⋆ Streamlined Roblox place editor
